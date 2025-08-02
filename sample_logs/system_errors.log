@@ -1,0 +1,20 @@
+[ERROR] 2025-01-12 14:20:15 - WebServer: Failed to start on port 80: Address already in use
+[WARN]  2025-01-12 14:20:16 - WebServer: Attempting to start on alternative port 8080
+[INFO]  2025-01-12 14:20:17 - WebServer: Successfully started on port 8080
+[INFO]  2025-01-12 14:21:30 - Database: Connection established to MySQL server
+[ERROR] 2025-01-12 14:22:45 - Authentication: Invalid credentials for user 'admin'
+[ERROR] 2025-01-12 14:22:46 - Authentication: Login attempt failed - account locked
+[WARN]  2025-01-12 14:23:00 - Security: Suspicious activity detected from IP 10.0.0.15
+[CRITICAL] 2025-01-12 14:23:15 - Security: Potential brute force attack in progress
+[ERROR] 2025-01-12 14:24:30 - FileSystem: Permission denied accessing /secure/config.xml
+[ERROR] 2025-01-12 14:25:00 - Network: Socket timeout while connecting to external service
+[WARN]  2025-01-12 14:26:15 - Performance: Response time degraded: 2.5 seconds average
+[ERROR] 2025-01-12 14:27:30 - Transaction: Payment processing failed - card declined
+[ERROR] 2025-01-12 14:28:45 - Database: Deadlock detected in transaction: rolling back
+[CRITICAL] 2025-01-12 14:29:00 - System: Available memory below critical threshold: 128MB remaining
+[WARN]  2025-01-12 14:30:15 - Backup: Scheduled backup delayed due to high system load
+[ERROR] 2025-01-12 14:31:30 - Integration: API call to billing service failed: HTTP 500
+[INFO]  2025-01-12 14:32:45 - Cache: Refreshed user session cache (1,247 entries)
+[ERROR] 2025-01-12 14:33:00 - Validation: Invalid JSON format in request payload
+[WARN]  2025-01-12 14:34:15 - Monitor: CPU usage sustained above 80% for 5 minutes
+[ERROR] 2025-01-12 14:35:30 - Email: Failed to send notification email: SMTP authentication failed
